@@ -1,0 +1,23 @@
+{
+  "paper": "ICML 2018 PMLR 80 pp.3296-3305",
+  "benchmark_repository": "https://github.com/OptiSys-ZJU/Cache-Coliseum",
+  "benchmark_commit": "0fa822c347ffa65da0fd072f6d6a39902c867d93",
+  "audit": [
+    {
+      "file": "cache/evict/algorithms.py",
+      "lines": "106-153",
+      "finding": "chains_len appended as 1 but not incremented in access(); not used for our experiments"
+    },
+    {
+      "file": "cache/evict/predictor.py",
+      "lines": "264-284",
+      "finding": "PLECO weights and score matched by independent implementation"
+    }
+  ],
+  "cpu": "AMD Ryzen 7 9800X3D",
+  "gpu": "RTX 5080 16GB (not used)",
+  "date": "2026-11-28",
+  "updated": "2026-11-29",
+  "ranking_reference": "Liu et al., ICML2020, PMLR119:6237-6247, https://proceedings.mlr.press/v119/liu20f.html",
+  "order_bound": "Supplementary derivation, ALG<=OPT+M<=OPT+L_pair/ln(2), on-policy complete-pair loss, unrestricted paging scoring; proof in handout section11"
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "elapsed_seconds": 4.409912900009658,
+  "runs": 15120,
+  "data_sha256": {
+    "brightkite": "43c8cd7aa2a021ee07e38325366b0608983ebb931d103480ff6885bf6acfeb7f",
+    "citi": "74db4f0d0dd137132ae6218570427bf25bdb2b9f323f1a44e1fdc6d32ae7d4e1"
+  }
+}

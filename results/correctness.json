@@ -1,0 +1,6 @@
+{
+  "exact_OPT_cases": 240,
+  "independent_PM_cases": 120,
+  "independent_PLECO_predictions": 150,
+  "passed": true
+}

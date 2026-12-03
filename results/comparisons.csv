@@ -1,0 +1,21 @@
+﻿dataset,baseline,candidate,traces,relative_miss_reduction,ci_lo,ci_hi,wins,ties,losses
+brightkite,"('pleco', '-1', 'PM-H-rand')","('pleco', '-1', 'PM-H-LRU')",100,0.0003116823824823589,9.493628183465385e-05,0.0005488696654479541,31,57,12
+brightkite,"('regression', 'Blind')","('ranking', 'Blind')",100,-0.0018108912171777014,-0.004031240511649775,0.00026473299539257007,8,78,14
+brightkite,"('none', 'LRU')","('regression', 'Blind')",100,0.08084651052193559,0.06136177155639602,0.10104303869281493,63,31,6
+brightkite,"('none', 'LRU')","('ranking', 'Blind')",100,0.07918202354060155,0.05925020725068269,0.09973831536711329,62,29,9
+brightkite,"('regression_PMTuned', 'PM-k')","('regression_BlindTuned', 'Blind')",100,0.056159199120986436,0.04000417156915177,0.07302887944981497,55,35,10
+brightkite,"('regression', 'PM-k')","('regression_PMTuned', 'PM-k')",100,-0.0004885794552338396,-0.001679402157452581,0.0006153888051901384,8,81,11
+brightkite,"('ranking_PMTuned', 'PM-k')","('ranking_BlindTuned', 'Blind')",100,0.053988029803346715,0.03757542874487785,0.07114253454260881,52,38,10
+brightkite,"('ranking', 'PM-k')","('ranking_PMTuned', 'PM-k')",100,0.0,0.0,0.0,0,100,0
+brightkite,"('regression_BlindTuned', 'Blind')","('ranking_BlindTuned', 'Blind')",100,-0.0018108912171777014,-0.004031240511649775,0.00026473299539257007,8,78,14
+brightkite,"('regression_PMTuned', 'PM-k')","('ranking_PMTuned', 'PM-k')",100,0.0004883408619216212,-0.0005084611156793595,0.0015603344012968888,9,85,6
+citi,"('pleco', '-1', 'PM-H-rand')","('pleco', '-1', 'PM-H-LRU')",12,0.0,0.0,0.0,0,12,0
+citi,"('regression', 'Blind')","('ranking', 'Blind')",12,0.0008863938543359762,5.890586813652454e-05,0.0017051955567656896,8,0,4
+citi,"('none', 'LRU')","('regression', 'Blind')",12,0.12074922713220582,0.09965165806767545,0.13920554032111726,12,0,0
+citi,"('none', 'LRU')","('ranking', 'Blind')",12,0.12152858961369595,0.10091660998740169,0.13987384769065164,12,0,0
+citi,"('regression_PMTuned', 'PM-k')","('regression_BlindTuned', 'Blind')",12,0.07954854500951858,0.06093557410327809,0.09618615267162602,12,0,0
+citi,"('regression', 'PM-k')","('regression_PMTuned', 'PM-k')",12,2.7195344157071588e-05,-0.000606021380854288,0.0006675037163385467,6,1,5
+citi,"('ranking_PMTuned', 'PM-k')","('ranking_BlindTuned', 'Blind')",12,0.08071444106133097,0.06247399213683278,0.097148903818363,12,0,0
+citi,"('ranking', 'PM-k')","('ranking_PMTuned', 'PM-k')",12,-0.0002447314751869989,-0.0006295514172894479,0.0001623029710022178,4,0,8
+citi,"('regression_BlindTuned', 'Blind')","('ranking_BlindTuned', 'Blind')",12,0.0008863938543359762,5.890586813652454e-05,0.0017051955567656896,8,0,4
+citi,"('regression_PMTuned', 'PM-k')","('ranking_PMTuned', 'PM-k')",12,-0.0003807451726951516,-0.0007866509909632557,2.7649973752971728e-05,3,2,7

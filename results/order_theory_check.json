@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "alphabet": 4,
+  "capacities": [
+    1,
+    2,
+    3
+  ],
+  "max_suffix_length": 7,
+  "action_transitions": 262128,
+  "non_furthest_actions": 106200,
+  "positive_bellman_advantages": 68352,
+  "statement": "Each eviction contributes Bellman disadvantage in {0,1}; farthest-future eviction contributes 0."
+}
